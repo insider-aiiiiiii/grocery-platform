@@ -98,7 +98,7 @@ export function MerchantTable({ merchants, onRefresh, token }: MerchantTableProp
   const handleDownloadCredentials = (m: MerchantShopItem, pwd: string) => {
     const content = [
       "========================================================",
-      "DUKANDAAR HYPERLOCAL GROCERY PLATFORM",
+      "VANIK - APNI DUKAN, APNA VYAPAR",
       hi ? "मर्चेंट अकाउंट लॉगिन की जानकारी" : "MERCHANT ACCOUNT LOGIN CREDENTIALS",
       "========================================================",
       hi ? `दुकान का नाम    : ${m.shopName}` : `Shop Name       : ${m.shopName}`,

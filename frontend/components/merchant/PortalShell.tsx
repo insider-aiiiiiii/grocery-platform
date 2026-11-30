@@ -22,6 +22,7 @@ import { useQuery } from "@tanstack/react-query";
 import { merchantApi } from "@/lib/api/merchant";
 import { clearQueryCache } from "@/lib/query/client";
 
+import BrandLogo from "@/components/brand/BrandLogo";
 const links = [
   { href: "/merchant", labelEn: "My QR", labelHi: "मेरा QR", icon: QrCode },
   { href: "/merchant/inventory", labelEn: "Inventory", labelHi: "स्टॉक व बैच", icon: Boxes },
@@ -130,12 +131,10 @@ export function PortalShell({ children }: { children: React.ReactNode }) {
     <>
       {/* Brand Header */}
       <div className="flex h-[76px] items-center gap-3 border-b border-white/10 px-6">
-        <div className="grid h-10 w-10 place-items-center rounded-2xl bg-[#E8A33D] text-[#123324] font-bold shadow-sm">
-          <Store size={20} />
-        </div>
+        <BrandLogo className="h-10 w-10 rounded-2xl" />
         <div>
           <p className="font-display text-xl font-bold tracking-tight text-white leading-tight">
-            Dukandaar
+            Vanik
           </p>
           <p className="text-[10px] font-medium uppercase tracking-[.18em] text-[#a2b5a8]">
             {lang === "hi" ? "दुकानदार पोर्टल" : "Merchant Workspace"}

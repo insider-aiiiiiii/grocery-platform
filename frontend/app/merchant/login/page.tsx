@@ -14,12 +14,12 @@ import {
   Languages,
   LockKeyhole,
   Phone,
-  Store,
   Sparkles,
 } from "lucide-react";
 import { merchantApi, getApiError } from "@/lib/api/merchant";
 import { clearQueryCache } from "@/lib/query/client";
 
+import BrandLogo from "@/components/brand/BrandLogo";
 const schema = z.object({
   mobile_number: z
     .string()
@@ -103,12 +103,10 @@ export default function MerchantLoginPage() {
 
         {/* Brand Header */}
         <div className="relative flex items-center gap-3.5 z-10">
-          <div className="grid h-11 w-11 place-items-center rounded-2xl bg-[#E8A33D] text-[#123324] font-bold shadow-md">
-            <Store size={22} />
-          </div>
+          <BrandLogo className="h-11 w-11 rounded-2xl" />
           <div>
             <p className="font-display text-2xl font-bold tracking-tight text-white leading-tight">
-              Dukandaar
+              Vanik
             </p>
             <p className="text-[10px] font-semibold uppercase tracking-[.2em] text-[#a2b5a8]">
               {lang === "hi" ? "व्यापारी वर्कस्पेस" : "Merchant Workspace"}
@@ -182,7 +180,7 @@ export default function MerchantLoginPage() {
 
         {/* Footer */}
         <p className="relative text-[11px] text-[#81998b] z-10">
-          © 2026 Dukandaar · {lang === "hi" ? "मर्चेंट वर्कस्पेस" : "Merchant Workspace"}
+          © 2026 Vanik · {lang === "hi" ? "मर्चेंट वर्कस्पेस" : "Merchant Workspace"}
         </p>
       </section>
 
@@ -194,12 +192,10 @@ export default function MerchantLoginPage() {
             {/* Top Bar: Mobile Brand + Language Switcher */}
             <div className="mb-6 flex items-center justify-between">
               <div className="flex items-center gap-2.5 lg:hidden">
-                <div className="grid h-9 w-9 place-items-center rounded-xl bg-[#E8A33D] text-[#123324] font-bold shadow-xs">
-                  <Store size={18} />
-                </div>
+                <BrandLogo className="h-9 w-9 rounded-xl" />
                 <div>
                   <p className="font-display font-bold text-base text-[#123324] leading-none">
-                    Dukandaar
+                    Vanik
                   </p>
                   <p className="text-[9px] uppercase tracking-wider text-[#6d756f] mt-0.5">
                     Merchant

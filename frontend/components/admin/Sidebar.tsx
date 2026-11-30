@@ -3,6 +3,7 @@
 import React, { useState, useEffect } from "react";
 import { useRouter } from "next/navigation";
 import { signOutAdmin } from "@/lib/api/client";
+import BrandLogo from "@/components/brand/BrandLogo";
 import {
   LayoutDashboard,
   Store,
@@ -100,12 +101,10 @@ export function Sidebar({
         {/* Brand Header */}
         <div className="flex items-center justify-between border-b border-white/10 pb-4 px-2">
           <div className="flex items-center gap-3">
-            <div className="grid h-10 w-10 place-items-center rounded-2xl bg-[#E8A33D] text-[#123324] font-bold shadow-sm shrink-0">
-              <Store size={20} />
-            </div>
+            <BrandLogo className="h-10 w-10 rounded-2xl" />
             <div>
               <p className="font-display text-xl font-bold tracking-tight text-white leading-tight">
-                Dukandaar
+                Vanik
               </p>
               <p className="text-[10px] font-medium uppercase tracking-[.18em] text-[#a2b5a8]">
                 {lang === "hi" ? "सुपर एडमिन कंसोल" : "Super Admin Console"}
