@@ -2,6 +2,8 @@
 
 import React, { useState, useEffect } from "react";
 import Link from "next/link";
+import BrandLogo from "@/components/brand/BrandLogo";
+import { BRAND_NAME, BRAND_TAGLINE_EN } from "@/components/brand/brand";
 import {
   ArrowUpRight,
   Boxes,
@@ -9,7 +11,6 @@ import {
   MessageCircle,
   ShieldCheck,
   Sparkles,
-  Store,
   CheckCircle2,
 } from "lucide-react";
 
@@ -40,8 +41,8 @@ export default function Home() {
   };
 
   const t = {
-    platformTitle: lang === "hi" ? "दुकानदार" : "Dukandaar",
-    platformSubtitle: lang === "hi" ? "हाइपरलोकल ग्रॉसरी प्लेटफॉर्म" : "Grocery Platform",
+    platformTitle: BRAND_NAME,
+    platformSubtitle: BRAND_TAGLINE_EN,
     platformActive: lang === "hi" ? "प्लेटफॉर्म सक्रिय" : "Platform Active",
     signIn: lang === "hi" ? "लॉगिन करें" : "Sign In",
     badge: lang === "hi" ? "स्थानीय किराना दुकानों के लिए आधुनिक मंच · आपकी अपनी दुकान" : "Tools for local grocery · आपकी अपनी दुकान",
@@ -91,9 +92,7 @@ export default function Home() {
       <header className="relative z-10 mx-auto flex max-w-7xl items-center justify-between px-6 py-6 sm:px-10">
         {/* Brand Logo & Name */}
         <div className="flex items-center gap-3">
-          <div className="grid h-11 w-11 place-items-center rounded-2xl bg-[#123324] text-[#E8A33D] shadow-md border border-[#1F5D42]/40">
-            <Store size={22} />
-          </div>
+          <BrandLogo className="h-11 w-11 rounded-2xl border border-[#1F5D42]/40" />
           <div>
             <div className="flex items-center gap-2">
               <span className="font-display text-2xl font-bold tracking-tight text-[#123324] leading-tight">
@@ -162,9 +161,7 @@ export default function Home() {
               className="group relative flex min-h-[155px] flex-col justify-between overflow-hidden rounded-2xl bg-[#123324] p-5 text-white border border-[#1F5D42]/40 shadow-sm transition hover:bg-[#16402d] hover:shadow-md"
             >
               <div className="flex items-center justify-between">
-                <span className="grid h-10 w-10 place-items-center rounded-xl bg-[#E8A33D] text-[#123324] shadow-xs">
-                  <Store size={20} />
-                </span>
+                <BrandLogo className="h-10 w-10 rounded-xl" />
                 <span className="rounded-full bg-white/10 p-1.5 text-white/70 transition group-hover:bg-[#E8A33D] group-hover:text-[#123324] group-hover:-translate-y-0.5 group-hover:translate-x-0.5">
                   <ArrowUpRight size={16} />
                 </span>
@@ -219,7 +216,7 @@ export default function Home() {
                 </p>
               </div>
               <span className="rounded-full bg-[#e7f2eb] border border-[#cbe1d5] px-3 py-1 text-[11px] font-bold text-[#1F5D42]">
-                Dukandaar UI
+                Vanik UI
               </span>
             </div>
 
@@ -301,7 +298,7 @@ export default function Home() {
       <footer className="relative z-10 border-t border-[#ddd6ca] bg-[#FFFDF8]/70 py-6 px-6 sm:px-10">
         <div className="mx-auto flex max-w-7xl flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#6d756f]">
           <div className="flex items-center gap-2">
-            <span className="font-display font-bold text-sm text-[#123324]">Dukandaar</span>
+            <span className="font-display font-bold text-sm text-[#123324]">Vanik</span>
             <span>{t.footerText}</span>
           </div>
           <div className="flex items-center gap-4">

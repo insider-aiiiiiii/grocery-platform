@@ -2,8 +2,9 @@
 
 import { useEffect, useState } from "react";
 import Link from "next/link";
-import { ArrowLeft, ShieldAlert, Store, KeyRound, PhoneCall } from "lucide-react";
+import { ArrowLeft, ShieldAlert, KeyRound, PhoneCall } from "lucide-react";
 
+import BrandLogo from "@/components/brand/BrandLogo";
 function usePortalLang() {
   const [lang, setLang] = useState<"en" | "hi">("en");
   useEffect(() => {
@@ -35,10 +36,8 @@ export default function MerchantRecoveryPage() {
             {isHi ? "लॉगिन पर लौटें" : "Back to sign in"}
           </Link>
           <div className="flex items-center gap-1.5 text-xs font-bold text-[#123324]">
-            <div className="grid h-6 w-6 place-items-center rounded-lg bg-[#E8A33D] text-[#123324]">
-              <Store size={13} />
-            </div>
-            <span>Dukandaar</span>
+            <BrandLogo className="h-6 w-6 rounded-lg" />
+            <span>Vanik</span>
           </div>
         </div>
 

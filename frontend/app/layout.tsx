@@ -18,8 +18,8 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "QR Local — Hyperlocal Grocery Platform",
-  description: "Hyperlocal grocery ordering directly via QR & WhatsApp Click-to-Chat",
+  title: "Vanik — Apni dukan, Apna Vyapar",
+  description: "Vanik — Apni dukan, Apna Vyapar. Hyperlocal grocery ordering directly via QR & WhatsApp Click-to-Chat",
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {

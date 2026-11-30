@@ -252,7 +252,7 @@ export default function SuperAdminDashboard() {
             </button>
             <div>
               <h2 className="font-display font-bold text-lg md:text-xl text-[#123324] leading-tight">
-                {hi ? "Dukandaar सुपर एडमिन कंसोल" : "Dukandaar Super Admin Console"}
+                {hi ? "Vanik सुपर एडमिन कंसोल" : "Vanik Super Admin Console"}
               </h2>
               <p className="text-[11px] text-[#6d756f]">
                 {lang === "hi" ? "प्लेटफॉर्म नेटवर्क • सभी दुकानदार" : "Platform Network • All Tenants"}
