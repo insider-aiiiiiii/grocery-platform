@@ -3,8 +3,9 @@
 import React, { useState, useEffect } from "react";
 import { useRouter } from "next/navigation";
 import { signOutAdmin } from "@/lib/api/client";
-import { Store, Search, LogOut, Languages } from "lucide-react";
+import { Search, LogOut, Languages } from "lucide-react";
 
+import BrandLogo from "@/components/brand/BrandLogo";
 interface NavbarProps {
   adminEmail?: string;
   onSearch?: (query: string) => void;
@@ -92,11 +93,9 @@ export function Navbar({ adminEmail = "admin@platform.com", onSearch }: NavbarPr
     <header className="h-14 w-full px-6 flex items-center justify-between z-40 bg-[#123324] border-b border-[#1F5D42]/30 shadow-sm fixed top-0 left-0 right-0">
       {/* Brand */}
       <div className="flex items-center gap-2.5">
-        <div className="w-8 h-8 rounded-xl bg-[#E8A33D] flex items-center justify-center text-[#123324] font-bold shadow-xs">
-          <Store className="w-5 h-5" />
-        </div>
+        <BrandLogo className="h-8 w-8 rounded-xl" />
         <div>
-          <span className="text-base font-display font-bold tracking-tight text-white">Dukandaar</span>
+          <span className="text-base font-display font-bold tracking-tight text-white">Vanik</span>
           <span className="ml-2 px-1.5 py-0.5 rounded text-[10px] font-bold bg-[#2a684c] text-emerald-200 border border-[#3e8464] tracking-wider">
             {lang === "hi" ? "एडमिन" : "ADMIN"}
           </span>

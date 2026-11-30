@@ -19,6 +19,7 @@ import {
 } from "lucide-react";
 import { PublicShopInfo } from "@/lib/api/customer";
 
+import BrandLogo from "@/components/brand/BrandLogo";
 interface ShopHeaderProps {
   shop: PublicShopInfo;
   language?: "en" | "hi";
@@ -126,14 +127,12 @@ export function ShopHeader({
 
   return (
     <header className="relative w-full z-20 pb-2">
-      {/* 1. Top Dukandaar Brand Header Bar */}
+      {/* 1. Top Vanik Brand Header Bar */}
       <div className="sticky top-0 z-30 flex h-14 items-center justify-between bg-[#123324] px-4 shadow-md border-b border-[#1F5D42]/30">
         <div className="flex items-center gap-2.5">
-          <div className="grid h-8 w-8 place-items-center rounded-xl bg-[#E8A33D] text-[#123324] font-bold shadow-sm shrink-0">
-            <Store size={18} />
-          </div>
+          <BrandLogo className="h-8 w-8 rounded-xl" />
           <div>
-            <span className="font-display font-bold text-base text-white tracking-tight">Dukandaar</span>
+            <span className="font-display font-bold text-base text-white tracking-tight">Vanik</span>
             <span className="ml-2 text-[10px] font-medium text-[#a2b5a8] hidden sm:inline">
               {isHindi ? "स्थानीय ऑनलाइन दुकान" : "Local Store"}
             </span>

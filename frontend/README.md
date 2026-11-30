@@ -1,4 +1,4 @@
-# Grocery Platform Frontend
+# Vanik Frontend
 
 Next.js frontend for the Grocery Platform Django REST Framework backend.
 

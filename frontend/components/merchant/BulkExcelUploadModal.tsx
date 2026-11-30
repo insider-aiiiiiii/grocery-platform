@@ -58,7 +58,7 @@ export function BulkExcelUploadModal({
     const url = URL.createObjectURL(blob);
     const link = document.createElement("a");
     link.href = url;
-    link.setAttribute("download", "dukandaar_catalog_template.csv");
+    link.setAttribute("download", "vanik_catalog_template.csv");
     document.body.appendChild(link);
     link.click();
     document.body.removeChild(link);
